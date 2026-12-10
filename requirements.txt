@@ -1,0 +1,4 @@
+moto[server]
+boto3
+flask
+requests
